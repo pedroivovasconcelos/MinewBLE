@@ -2,6 +2,13 @@
 
 Função AWS Lambda em Python que recebe leituras de um gateway BLE da Minew, filtra os crachás com acelerômetro (identificados pelo código `A103` no `rawData`) e grava os dados no Amazon DynamoDB, com um alerta simples de possível queda.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/fall-dark.svg">
+  <img src="docs/images/fall-light.svg" width="560" alt="Curva de aceleração que cai abaixo do limiar e depois sobe com o impacto">
+</picture>
+
+O desenho ilustra a regra do alerta: a aceleração cai abaixo do limiar e o impacto vem logo depois. Não são dados medidos.
+
 **Status:** protótipo, mantido como arquivo. Não há desenvolvimento ativo.
 
 #vitrinedev
